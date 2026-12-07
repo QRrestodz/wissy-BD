@@ -1,0 +1,10 @@
+BIRTHDAY SITE FOR WISSY - COUPONS (from Raid)
+
+1. One dare: I'll do whatever challenge you give me
+2. One long call, any time you need someone to talk to
+3. One "you were right" from me, valid on any argument (yes, even that one)
+
+Label shown above them on the page: "Tap a coupon to use it"
+Each coupon says "Tap to use" and gets a REDEEMED stamp when tapped.
+
+(Edit them in index.html, inside the CONFIG block at the top of the script, under "coupons".)
